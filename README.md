@@ -1,13 +1,47 @@
-## Hi there 👋
+# Hi there 👋 I'm Francisco Ricardo Inácio
+
+**Software Developer | Cybersecurity Student | Python Enthusiast**
+
+I am a developer in constant evolution, focusing on creating robust and secure solutions. Currently, i am deepening my knowledge in **Cybersecurity** and data architecture.
+
+---
+
+### 🛠️ Tech Toolbox
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+
+* **Languages & Frameworks**: Python, Flutter, and FlutterFlow.
+* **Databases**: PostgreSQL.
+* **Interests**: Information Security and Cryptography.
+
+---
+
+### 💻 What I'm working on
+
+* **"Aqui" Project**: A location-based app for essential services like bars, restaurants, and pharmacies.
+* **"Troq" Project**: Development of an ecosystem focused on the exchange of products and services.
+* **"Arruma minha cidade" Project**: Development of systems focused on urban maintenance planning and execution.
+
+---
+
+### 📚 Beyond the Code
+
+* **Reading**: I am an avid reader; my favorite book is **The Metamorphosis** by Franz Kafka. I also greatly appreciate the works of José Saramago. 
+* **Location**: Fortaleza - CE ☀️.
+
+---
 
 
-**Sou Ricardo Inacio** I am a developer in training. I have a great appreciation for Python, cybersecurity and cryptography.
 
-- I am finishing a technical course in systems development and learning Python.
+### 📫 How to find me
 
-- I participated in the development of two systems: one focused on the planning and execution of urban maintenance services and the other focused on the purchase, sale, and exchange of services or products.
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/franciscor.exe)
 
-- How to contact me: @franciscor.exe
+---
 
-- Fun fact: I am an avid reader and my favorite author is José Saramago.
+---
+
+---
   
